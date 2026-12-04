@@ -43,7 +43,7 @@ Android、Flutter 及相关技术的学习笔记和面试知识点索引。
 
 | 文档 |
 |------|
-| [Android / Flutter 架构分层](study/Architecture/Android_Flutter架构分层.md) · [MVP 与 MVVM 对比](study/Architecture/MVP与MVVM对比.md) · [Flutter 即时通讯 IM 架构设计](study/Architecture/Flutter即时通讯IM架构设计.md) · [Flutter IM 网络库设计](study/Architecture/Flutter-IM网络库设计.md) · [H5 活动页→App 延迟深度链接](study/Architecture/H5活动页到App内-延迟深度链接.md) |
+| [Android / Flutter 架构分层](study/Architecture/Android_Flutter架构分层.md) · [MVP、MVVM 与 MVI 对比](study/Architecture/MVP与MVVM对比.md) · [Flutter 即时通讯 IM 架构设计](study/Architecture/Flutter即时通讯IM架构设计.md) · [Flutter IM 网络库设计](study/Architecture/Flutter-IM网络库设计.md) · [H5 活动页→App 延迟深度链接](study/Architecture/H5活动页到App内-延迟深度链接.md) |
 
 ### Java
 
